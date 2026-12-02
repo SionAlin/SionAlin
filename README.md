@@ -17,4 +17,4 @@ I build software that integrates AI, with a focus on clean engineering and under
 ## Contact
 
 - Email: alin.sion878@gmail.com
-- LeetCode: [leetcode.com/u/alin_sion](https://leetcode.com/u/alin_sion/)
+- Linkedin: [linkedin.com/in/alin-sion-29b193320/](https://www.linkedin.com/in/alin-sion-29b193320/)
